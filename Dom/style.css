@@ -74,10 +74,24 @@ ul{
    margin-top: 5rem;
 }
 
+.todo-list{
+       color: white;
+       text-transform: capitalize;
+           text-align: left;
+           width: 70vw;
+           margin: 2rem auto;
+}
+.todo-list li{
+    background-color: #212121;
+    padding: 0.7rem;
+    margin-top: 1rem;
+ 
+}
+
 .form-todo{
     /* border: solid red 2px; */
     display: flex;
-    height: 5vh;
+    height: 7vh;
     width: 70vw;
     margin: auto;
     margin-top: 1rem;
